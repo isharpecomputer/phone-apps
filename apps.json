@@ -1,6 +1,18 @@
 {
-    "updated":  "2026-11-11T14:02:55Z",
+    "updated":  "2026-12-08T18:34:28Z",
     "apps":  [
+                 {
+                     "id":  "com.isharpe.gameline",
+                     "name":  "Game Line",
+                     "description":  "Your college team\u0027s next game in one line (date, time, opponent, TV channel); tap it for the whole season, wins in green and losses in red. Basketball, football or both.",
+                     "versionCode":  1,
+                     "versionName":  "0.1",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/gameline-v0.1/GameLine-0.1.apk",
+                     "sha256":  "b8ff2bbcb04d75f0a64f73c6955d8a3a4b70df300d0699e6ee9795ea0aac660e",
+                     "size":  6490559,
+                     "releaseNotes":  "First version: your college team\u0027s next game in one line (date, time, opponent, TV channel); tap for the whole season. Basketball, football or both; pick any team.",
+                     "released":  "2026-12-08T18:34:28Z"
+                 },
                  {
                      "id":  "com.isharpe.crm",
                      "name":  "iSharpe CRM",

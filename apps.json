@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-08T18:34:28Z",
+    "updated":  "2026-12-08T20:18:20Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.gameline",
@@ -77,13 +77,13 @@
                      "id":  "com.isharpe.launcher",
                      "name":  "Sharp",
                      "description":  "A clean home screen: the apps you pick, then one A–Z list of everything with a letter strip to jump through it.",
-                     "versionCode":  14,
-                     "versionName":  "0.14",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.14/Sharp-0.14.apk",
-                     "sha256":  "eb3331bac6f3f1176c0e6d7b332e1ec488b2abb843714776d8bd30b5cc0d6347",
-                     "size":  6619691,
-                     "releaseNotes":  "Fixes adding web apps (the iSharpe CRM, the dashboard): Chrome\u0027s Add to Home screen now works with Sharp. They show on the home screen and in the A-Z list; long-press then Remove shortcut takes one off.",
-                     "released":  "2026-11-11T13:34:36Z"
+                     "versionCode":  15,
+                     "versionName":  "0.15",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.15/Sharp-0.15.apk",
+                     "sha256":  "a8f774fb43b4e3dae02f861d66e4a19e11309157adc05effbc201affcf042cad",
+                     "size":  6636071,
+                     "releaseNotes":  "Widgets start at their own height, so one-line widgets stay one line; Taller/Shorter now in smaller steps, down to a slim 40 dp.",
+                     "released":  "2026-12-08T20:18:20Z"
                  },
                  {
                      "id":  "com.isharpe.weather",

@@ -1,17 +1,17 @@
 {
-    "updated":  "2026-12-08T20:18:37Z",
+    "updated":  "2026-12-08T22:05:24Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.gameline",
                      "name":  "Game Line",
                      "description":  "Your college team\u0027s next game in one line (date, time, opponent, TV channel); tap it for the whole season, wins in green and losses in red. Basketball, football or both.",
-                     "versionCode":  3,
-                     "versionName":  "0.3",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/gameline-v0.3/GameLine-0.3.apk",
-                     "sha256":  "15ae0977dcd90d57aa5681844f759dcd1957f33b9c9f7ce06344d6b5437487c9",
-                     "size":  6491631,
-                     "releaseNotes":  "Slim one-line widget with your team\u0027s logo, new calendar icon, privacy link, targets Android 16.",
-                     "released":  "2026-12-08T20:18:37Z"
+                     "versionCode":  4,
+                     "versionName":  "0.4",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/gameline-v0.4/GameLine-0.4.apk",
+                     "sha256":  "ad4b2d7fd3dae8e919d2891e82c9e4499fca71742ae3c3322daa45a4f98884f1",
+                     "size":  6524399,
+                     "releaseNotes":  "Tap a game for its box score. Basketball plus/minus for the game, the season and the last 5 games. Football stat tables.",
+                     "released":  "2026-12-08T22:05:24Z"
                  },
                  {
                      "id":  "com.isharpe.crm",

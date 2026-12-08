@@ -1,17 +1,17 @@
 {
-    "updated":  "2026-12-08T22:30:31Z",
+    "updated":  "2026-12-08T23:17:50Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.gameline",
                      "name":  "Game Line",
                      "description":  "Your college team\u0027s next game in one line (date, time, opponent, TV channel); tap it for the whole season, wins in green and losses in red. Basketball, football or both.",
-                     "versionCode":  6,
-                     "versionName":  "0.6",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/gameline-v0.6/GameLine-0.6.apk",
-                     "sha256":  "209cafa541376efad31e0ea11c8150c0c459fd1ca6a24f966020758a2e697d3e",
-                     "size":  6524399,
-                     "releaseNotes":  "Basketball box score adds 3-pointers made (3PM), 2-point % and 3-point %.",
-                     "released":  "2026-12-08T22:30:31Z"
+                     "versionCode":  7,
+                     "versionName":  "0.7",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/gameline-v0.7/GameLine-0.7.apk",
+                     "sha256":  "4de318277332befafa11e86a42354434f35deb36195e2de4bce80e8fb58262f2",
+                     "size":  6540787,
+                     "releaseNotes":  "Tap a player in a box score for season trend charts (checkboxes to show or hide each stat). Upcoming games show the betting line once it\u0027s posted.",
+                     "released":  "2026-12-08T23:17:50Z"
                  },
                  {
                      "id":  "com.isharpe.crm",

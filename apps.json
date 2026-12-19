@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T17:11:14Z",
+    "updated":  "2026-12-19T17:42:07Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.calendarline",
@@ -89,13 +89,13 @@
                      "id":  "com.isharpe.launcher",
                      "name":  "Sharp",
                      "description":  "A clean home screen: the apps you pick, then one A–Z list of everything with a letter strip to jump through it.",
-                     "versionCode":  18,
-                     "versionName":  "0.18",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.18/Sharp-0.18.apk",
-                     "sha256":  "217a5569df085d6b744de54b30dab4be96d83a4fe5828a5cb84170d1ee1b1dbe",
-                     "size":  25574325,
-                     "releaseNotes":  "Wake word: say \u0027Hey Sharp\u0027 (you can change the words) and Claude opens ready to talk. Off until you turn it on in Settings \u003e Wake word; listens on the phone only and shows a notice while it does. Also: \u0027Check what Claude offers\u0027 and a choice of how Claude opens.",
-                     "released":  "2026-12-19T17:11:14Z"
+                     "versionCode":  19,
+                     "versionName":  "0.19",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.19/Sharp-0.19.apk",
+                     "sha256":  "1759b0837cf6f17c00a1f56ee50482dc2f292577ad937141f85e2a980a319e75",
+                     "size":  25590709,
+                     "releaseNotes":  "Wake word: Settings now shows what it is doing (Now / Last heard / Last wake), and so does its notice. Fix: it no longer stays paused on phones where \u0027Hey Google\u0027 is always listening.",
+                     "released":  "2026-12-19T17:42:07Z"
                  },
                  {
                      "id":  "com.isharpe.weather",

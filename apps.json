@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T16:46:00Z",
+    "updated":  "2026-12-19T17:11:14Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.calendarline",
@@ -89,13 +89,13 @@
                      "id":  "com.isharpe.launcher",
                      "name":  "Sharp",
                      "description":  "A clean home screen: the apps you pick, then one A–Z list of everything with a letter strip to jump through it.",
-                     "versionCode":  17,
-                     "versionName":  "0.17",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.17/Sharp-0.17.apk",
-                     "sha256":  "a442d10f621f7bda2fcba581ad3a0f783cc90efb8bf90afe16a6782a282ee12a",
-                     "size":  6636075,
-                     "releaseNotes":  "Widgets sit closer together; new setting \u0027Space between widgets\u0027 to adjust the gap",
-                     "released":  "2026-12-19T16:34:59Z"
+                     "versionCode":  18,
+                     "versionName":  "0.18",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.18/Sharp-0.18.apk",
+                     "sha256":  "217a5569df085d6b744de54b30dab4be96d83a4fe5828a5cb84170d1ee1b1dbe",
+                     "size":  25574325,
+                     "releaseNotes":  "Wake word: say \u0027Hey Sharp\u0027 (you can change the words) and Claude opens ready to talk. Off until you turn it on in Settings \u003e Wake word; listens on the phone only and shows a notice while it does. Also: \u0027Check what Claude offers\u0027 and a choice of how Claude opens.",
+                     "released":  "2026-12-19T17:11:14Z"
                  },
                  {
                      "id":  "com.isharpe.weather",

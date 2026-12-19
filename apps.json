@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T22:53:41Z",
+    "updated":  "2026-12-19T22:56:31Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.calendarline",
@@ -89,13 +89,13 @@
                      "id":  "com.isharpe.launcher",
                      "name":  "Sharp",
                      "description":  "A clean home screen: the apps you pick, then one A–Z list of everything with a letter strip to jump through it.",
-                     "versionCode":  20,
-                     "versionName":  "0.20",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.20/Sharp-0.20.apk",
-                     "sha256":  "e723a55b020412053ba21bda3606ffdf1c957b4690f3d52f2b724b6931c2c85c",
+                     "versionCode":  21,
+                     "versionName":  "0.21",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/launcher-v0.21/Sharp-0.21.apk",
+                     "sha256":  "683e4b2311e14e43161ed6a20cf2adcdfe4109e0f778a0aa0a55479170c62162",
                      "size":  25590709,
-                     "releaseNotes":  "Wake word: also wakes when the phone hears \u0027Hey Sharp\u0027 as \u0027a sharp\u0027 (or \u0027hi\u0027, \u0027eh\u0027, \u0027hay sharp\u0027) at the start of what you say.",
-                     "released":  "2026-12-19T22:53:41Z"
+                     "releaseNotes":  "Wake word: \u0027ok\u0027 and \u0027okay\u0027 both count; list several phrases with commas (e.g. OK Claude, Hey Claude). New default: Hey Claude, Okay Claude.",
+                     "released":  "2026-12-19T22:56:31Z"
                  },
                  {
                      "id":  "com.isharpe.weather",

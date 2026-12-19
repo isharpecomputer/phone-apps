@@ -1,6 +1,18 @@
 {
-    "updated":  "2026-12-13T02:14:52Z",
+    "updated":  "2026-12-19T15:10:06Z",
     "apps":  [
+                 {
+                     "id":  "com.isharpe.calendarline",
+                     "name":  "Calendar Line",
+                     "description":  "Your next personal Google Calendar event as one line at the top of the phone (only if it\u0027s within a week, or how far you choose). Add and change events; they sync to Google Calendar.",
+                     "versionCode":  1,
+                     "versionName":  "0.1",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/calendarline-v0.1/CalendarLine-0.1.apk",
+                     "sha256":  "fc8c727ffe9167ea7eb58a4cdc78bfdc494e403ba07b05f274bb270ab31b8bc8",
+                     "size":  662153,
+                     "releaseNotes":  "First version: your next personal calendar event as one line (within a week, or how far you pick in Settings), widget, and add/change/delete events that sync to Google Calendar.",
+                     "released":  "2026-12-19T15:10:06Z"
+                 },
                  {
                      "id":  "com.isharpe.gameline",
                      "name":  "Game Line",

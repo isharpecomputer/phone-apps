@@ -1,17 +1,17 @@
 {
-    "updated":  "2026-12-19T15:10:06Z",
+    "updated":  "2026-12-19T15:16:19Z",
     "apps":  [
                  {
                      "id":  "com.isharpe.calendarline",
                      "name":  "Calendar Line",
                      "description":  "Your next personal Google Calendar event as one line at the top of the phone (only if it\u0027s within a week, or how far you choose). Add and change events; they sync to Google Calendar.",
-                     "versionCode":  1,
-                     "versionName":  "0.1",
-                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/calendarline-v0.1/CalendarLine-0.1.apk",
-                     "sha256":  "fc8c727ffe9167ea7eb58a4cdc78bfdc494e403ba07b05f274bb270ab31b8bc8",
-                     "size":  662153,
-                     "releaseNotes":  "First version: your next personal calendar event as one line (within a week, or how far you pick in Settings), widget, and add/change/delete events that sync to Google Calendar.",
-                     "released":  "2026-12-19T15:10:06Z"
+                     "versionCode":  2,
+                     "versionName":  "0.2",
+                     "apkUrl":  "https://github.com/isharpecomputer/phone-apps/releases/download/calendarline-v0.2/CalendarLine-0.2.apk",
+                     "sha256":  "2aa90670a014a6f3d55eb2edc29628b710919a6898cb4e7b52e281e00f4a78ca",
+                     "size":  672685,
+                     "releaseNotes":  "Add by voice: tap the mic (in the app, on the widget or the line, or hold the app icon), say the event, check the filled-in form, Save.",
+                     "released":  "2026-12-19T15:16:19Z"
                  },
                  {
                      "id":  "com.isharpe.gameline",
